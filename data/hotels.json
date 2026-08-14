@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "name": "The Grand Palace Hotel",
+    "location": "New Delhi, India",
+    "address": "123 Connaught Place, New Delhi",
+    "rating": 4.5,
+    "pricePerNight": 8500,
+    "currency": "INR",
+    "roomsAvailable": 12,
+    "amenities": [
+      "Free WiFi",
+      "Swimming Pool",
+      "Gym",
+      "Restaurant",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Deluxe",
+      "Suite",
+      "Executive"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 43210",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Ocean View Resort",
+    "location": "Goa, India",
+    "address": "45 Beach Road, Calangute, Goa",
+    "rating": 4.7,
+    "pricePerNight": 12000,
+    "currency": "INR",
+    "roomsAvailable": 8,
+    "amenities": [
+      "Free WiFi",
+      "Private Beach",
+      "Swimming Pool",
+      "Spa",
+      "Restaurant",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Deluxe",
+      "Ocean View Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "phone": "+91 98765 12345",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Mountain Breeze Hotel",
+    "location": "Manali, Himachal Pradesh, India",
+    "address": "78 Mall Road, Manali",
+    "rating": 4.4,
+    "pricePerNight": 7500,
+    "currency": "INR",
+    "roomsAvailable": 5,
+    "amenities": [
+      "Free WiFi",
+      "Restaurant",
+      "Room Service",
+      "Parking",
+      "Mountain View"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Deluxe",
+      "Family Room"
+    ],
+    "checkIn": "1:00 PM",
+    "checkOut": "11:00 AM",
+    "phone": "+91 98765 67890",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Royal Heritage Inn",
+    "location": "Jaipur, Rajasthan, India",
+    "address": "22 MI Road, Jaipur",
+    "rating": 4.6,
+    "pricePerNight": 7500,
+    "currency": "INR",
+    "roomsAvailable": 10,
+    "amenities": [
+      "Free WiFi",
+      "Restaurant",
+      "Swimming Pool",
+      "Spa",
+      "Airport Transfer"
+    ],
+    "roomTypes": [
+      "Heritage Room",
+      "Deluxe",
+      "Royal Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 11111",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Lakeview Grand Resort",
+    "location": "Udaipur, Rajasthan, India",
+    "address": "12 Lake Palace Road, Udaipur",
+    "rating": 4.8,
+    "pricePerNight": 11000,
+    "currency": "INR",
+    "roomsAvailable": 6,
+    "amenities": [
+      "Free WiFi",
+      "Swimming Pool",
+      "Lake View",
+      "Spa",
+      "Restaurant",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Deluxe",
+      "Lake View Room",
+      "Royal Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 22222",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "The Palm Residency",
+    "location": "Mumbai, Maharashtra, India",
+    "address": "56 Marine Drive, Mumbai",
+    "rating": 4.4,
+    "pricePerNight": 9500,
+    "currency": "INR",
+    "roomsAvailable": 15,
+    "amenities": [
+      "Free WiFi",
+      "Restaurant",
+      "Gym",
+      "Room Service",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Deluxe",
+      "Executive Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 33333",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Green Valley Retreat",
+    "location": "Ooty, Tamil Nadu, India",
+    "address": "34 Botanical Garden Road, Ooty",
+    "rating": 4.5,
+    "pricePerNight": 5800,
+    "currency": "INR",
+    "roomsAvailable": 9,
+    "amenities": [
+      "Free WiFi",
+      "Garden",
+      "Restaurant",
+      "Mountain View",
+      "Parking",
+      "Room Service"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Deluxe",
+      "Family Room"
+    ],
+    "checkIn": "1:00 PM",
+    "checkOut": "11:00 AM",
+    "phone": "+91 98765 44444",
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Skyline Business Hotel",
+    "location": "Bengaluru, Karnataka, India",
+    "address": "89 MG Road, Bengaluru",
+    "rating": 4.2,
+    "pricePerNight": 7200,
+    "currency": "INR",
+    "roomsAvailable": 20,
+    "amenities": [
+      "Free WiFi",
+      "Gym",
+      "Business Center",
+      "Restaurant",
+      "Airport Transfer",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Business Deluxe",
+      "Executive Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 55555",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Golden Sands Beach Resort",
+    "location": "Kochi, Kerala, India",
+    "address": "101 Beach Road, Fort Kochi",
+    "rating": 4.7,
+    "pricePerNight": 8800,
+    "currency": "INR",
+    "roomsAvailable": 7,
+    "amenities": [
+      "Free WiFi",
+      "Private Beach",
+      "Swimming Pool",
+      "Spa",
+      "Restaurant",
+      "Water Sports"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Sea View Deluxe",
+      "Beach Villa"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "11:00 AM",
+    "phone": "+91 98765 66666",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Sunrise Paradise Hotel",
+    "location": "Hyderabad, Telangana, India",
+    "address": "25 Banjara Hills, Hyderabad",
+    "rating": 4.6,
+    "pricePerNight": 6800,
+    "currency": "INR",
+    "roomsAvailable": 14,
+    "amenities": [
+      "Free WiFi",
+      "Swimming Pool",
+      "Gym",
+      "Restaurant",
+      "Parking"
+    ],
+    "roomTypes": [
+      "Standard",
+      "Deluxe",
+      "Suite"
+    ],
+    "checkIn": "2:00 PM",
+    "checkOut": "12:00 PM",
+    "phone": "+91 98765 77777",
+    "available": true
+  }
+]
